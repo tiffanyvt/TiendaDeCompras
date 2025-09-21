@@ -1,0 +1,33 @@
+Personal
+
+email:
+sb-swkzn42017319@personal.example.com
+
+Contraseña:
+-=+i4^CP
+
+Nombre:
+John Doe
+
+Numero telefono:
+4089630256
+
+Card Number:
+4032032957832204
+
+Expiry:
+05/2030
+
+CVC Code:
+Any 3 digits
+
+Account ID:
+QKT4G3TD2J2V8
+
+Account number:
+55318823962875
+
+Routing number:
+325272063
+
+

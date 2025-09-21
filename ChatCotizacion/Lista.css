@@ -1,0 +1,91 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    color:#4c0a7f;
+    text-align: center;
+}
+/* NAVBAR */
+.navbar {
+    background-color: #340856 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.navbar .navbar-brand {
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #e0b3ff !important;
+}
+
+/* LOGO */
+.navbar-brand img {
+    width: 100px; /*si afecta mucho el navbar, cambiar a 60px*/
+    height: auto;
+}
+
+/* CENTRAR BUSQUEDA EN NAVBAR */
+.navbar-collapse {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+/* PERFIL */
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.navbar-nav img {
+    border: 2px solid #ffffff;
+}
+.avatar-cliente {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+}
+
+.chat-item {
+    transition: all 0.3s;
+    border-left: 4px solid transparent;
+}
+
+.chat-item:hover {
+    background-color: #f8f9fa;
+    border-left: 4px solid #4c0a7f;
+}
+
+.last-message {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 300px;
+    display: inline-block;
+}
+
+.btn {
+    margin-left: 20px;
+    margin-top: 5px;
+}
+
+hr {
+    color: black;
+}

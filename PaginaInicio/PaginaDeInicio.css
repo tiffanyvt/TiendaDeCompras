@@ -1,0 +1,318 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #340856 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.navbar .navbar-brand {
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #e0b3ff !important;
+}
+
+/* LOGO */
+.navbar-brand img {
+    width: 100px; /*si afecta mucho el navbar, cambiar a 60px*/
+    height: auto;
+}
+
+/* CENTRAR BUSQUEDA EN NAVBAR */
+.navbar-collapse {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+form.form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: white;
+    padding: 5px 7px;
+    border-radius: 8px;
+    width: 80%;
+    margin-left: 50px;
+}
+
+form.form .custom-select {
+    border-radius: 5px;
+    width: 50%;
+}
+
+.btn-buscar {
+    background-color: #6c757d; 
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-buscar:hover {
+    background-color: #5a6268;
+}
+
+/* PERFIL */
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.navbar-nav img {
+    border: 2px solid #ffffff;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-radius: 20px;
+    margin: 20px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(52, 8, 86, 0.5); 
+    border-radius: 20px;
+}
+
+.hero h1 {
+    position: relative;
+    font-size: 30px;
+    font-weight: 600px;
+    font-weight: bold;
+    background-color: rgba(255, 255, 255, 0.815);
+    padding: 20px;
+    border-radius: 15px;
+    color: #000000;
+}
+
+/* PRODUCTOS */
+.container-productos {
+    padding: 40px 20px;
+}
+
+.col-container {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+    margin: 15px;
+}
+
+.card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+    min-height: 300px; /* Ajusta según necesites */
+}
+
+.card-title {
+    font-size: 1.2rem;
+    color: #340856;
+    margin-bottom: 5px;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #555;
+    margin: 0;
+}
+
+.card-body a,
+.card-body button {
+    text-decoration: none !important;
+    color: white;
+}
+
+.card-body a:hover {
+    text-decoration: none !important;
+    color: white;
+}
+
+.btn-ver-mas, .btn-agregar-carrito, .btn-add-to-wishlist, .btn-ver-perfil {
+    width: 100%;
+    margin: 5px 0 0 0;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-ver-mas {
+    background-color: #340856;
+    color: white;
+}
+
+.btn-ver-mas:hover {
+    background-color: #521a80;
+}
+
+.btn-agregar-carrito {
+    background-color: #ff9900;
+    color: white;
+}
+
+.btn-agregar-carrito:hover {
+    background-color: #eb9b22;
+}
+
+.btn-add-to-wishlist {
+    background-color: #d3d3d3; /* gris claro */
+      color: #333 !important;
+}
+
+.btn-add-to-wishlist:hover {
+    background-color: #bcbcbc;
+}
+
+/* MODAL */
+.modal-content {
+    border-radius: 15px;
+}
+
+.btn-crear-lista {
+    background-color: #340856;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-crear-lista:hover {
+    background-color: #22043a;
+}
+
+/* RESULTADOS */
+.container-resultados {
+    padding: 20px;
+}
+
+.col-r {
+    margin-bottom: 20px;
+    margin: 2px 5px;
+}
+
+.cards {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cards .btn-ver-mas-b {
+    background-color: #340856;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-ver-mas-b { 
+    font-weight: bold;
+}
+
+.cards .btn-ver-mas-b:hover {
+    background-color: #521a80;
+}
+
+.no-result {
+    color: #999;
+    font-style: italic;
+}
+
+hr {
+    border-top: 2px solid #340856;
+}
+
+form.form input[type="search"],
+.input-search {
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 300px; /* Puedes ajustar este ancho */
+    min-width: 250px;
+}
+
+.btn-ver-perfil {
+    background-color: #340856;
+    color: white;
+}
+
+.btn-ver-perfil:hover {
+    background-color: #521a80;;
+}
+
+/* Espacio entre resultados de búsqueda */
+.col-r {
+    margin-bottom: 20px;
+}
+
+/* Que las cards de resultados no estén tan pegadas */
+.cards {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+marquee {
+    font-size: 50px;
+    color: #340856;
+}

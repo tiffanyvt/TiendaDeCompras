@@ -1,0 +1,232 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #340856 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.navbar .navbar-brand {
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #e0b3ff !important;
+}
+
+/* LOGO */
+.navbar-brand img {
+    width: 100px; /*si afecta mucho el navbar, cambiar a 60px*/
+    height: auto;
+}
+
+/* CENTRAR BUSQUEDA EN NAVBAR */
+.navbar-collapse {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+/* PERFIL */
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.navbar-nav img {
+    border: 2px solid #ffffff;
+}
+
+/* Contenedor principal del producto */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Información del producto */
+.product-info {
+    min-width: 280px;
+    max-width: 500px;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Estilo del título del producto */
+.product-info h1 {
+    font-size: 28px;
+    color: #340856;
+    margin-bottom: 15px;
+}
+
+/* Estilo general del texto */
+.product-info p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Precio destacado */
+.product-info .price {
+    font-weight: bold;
+    color: #000000;
+}
+
+/* Botones */
+.product-info button,
+.product-info .btn{
+    background-color: #4c0a7f;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.product-info button:hover,
+.product-info .btn:hover {
+    background-color: #36055c;
+}
+
+/* Sección de video */
+.video-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.video-container video {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+/* Sección de comentarios */
+.comment-section {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    margin-top: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Estilo de cada comentario */
+.comment-section .list-group-item {
+    background-color: #f9f9f9;
+    border: none;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.gallery-container {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+}
+
+.thumbnails {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        max-height: 500px;
+        overflow-y: auto;
+        width: 100px;
+}
+
+.thumbnails img, .thumbnails video {
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        cursor: pointer;
+        border: 2px solid transparent;
+        transition: border 0.3s;
+}
+
+.thumbnails img.active, .thumbnails video.active {
+        border: 2px solid #007bff;
+}
+
+.main-media {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+.main-media video,
+.main-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.el-vendedor {
+    text-decoration: none !important;
+    color: #e28306;
+}
+.el-vendedor:hover {
+    text-decoration: none !important;
+    color: #36055c;
+}
+
+.el-cliente {
+    text-decoration: none !important;
+    color: #e28306;
+}
+.el-cliente:hover {
+    text-decoration: none !important;
+    color: #36055c;
+}
+
+/* MODAL */
+.modal-content {
+    border-radius: 15px;
+}
+
+.btn-crear-lista {
+    background-color: #340856;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-crear-lista:hover {
+    background-color: #22043a;
+}
+
+.product-info .btn-add-to-wishlist {
+    background-color: #d3d3d3 !important;
+    color: #333 !important;
+}
+
+.product-info .btn-add-to-wishlist:hover {
+    background-color: #bcbcbc !important;
+}

@@ -1,0 +1,185 @@
+.body {
+    background-color: #f8f9fa;
+}
+
+h1 {
+    color: #343a40;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #340856 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.navbar .navbar-brand {
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #e0b3ff !important;
+}
+
+h1 {
+    color: white;
+}
+
+/* LOGO */
+.navbar-brand img {
+    width: 100px; /*si afecta mucho el navbar, cambiar a 60px*/
+    height: auto;
+}
+
+/* PERFIL */
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.navbar-nav img {
+    border: 2px solid #ffffff;
+}
+/* NAVBAR */
+
+.table {
+    margin-top: 20px;
+}
+
+.table thead th {
+    background-color: #343a40;
+    color: white;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+.table img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
+
+.btn-success {
+    margin-top: 20px;
+}
+
+.badge {
+    font-size: 0.9rem;
+}
+
+/* Estilos para el carrito */
+.table-carrito {
+    border: 2px solid #4c0a7f;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table-carrito thead th {
+    background-color: #4c0a7f;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+.table-carrito tbody tr {
+    border-bottom: 1px solid #e0b3ff;
+}
+
+.table-carrito tbody tr:last-child {
+    border-bottom: none;
+}
+
+.table-carrito tbody td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.cantidad-input {
+    border: 1px solid #4c0a7f !important;
+    max-width: 80px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.total-compra-container {
+    background-color: #f3e6ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: 1px solid #4c0a7f;
+    text-align: left; 
+}
+
+.total-compra-text {
+    color: #4c0a7f;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Estilos para los botones de acción del carrito */
+.btn-ver-producto {
+    background-color: #e0b3ff !important;
+    color: white !important;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-ver-producto:hover {
+    background-color: #d1a0f0 !important;
+    transform: scale(1.05);
+    text-decoration: none;
+    color: white !important;
+}
+
+.btn-eliminar-carrito {
+    background-color: #4c0a7f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-eliminar-carrito:hover {
+    background-color: #dc3545;
+    transform: scale(1.05);
+    color: white;
+}
+
+/* Contenedor de botones */
+.acciones-carrito {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+@media (min-width: 992px) {
+    .table-carrito {
+        margin-right: 20px;
+    }
+}
+
+@media (max-width: 991px) {
+    .total-compra-container {
+        text-align: center;
+    }
+
+    #paypal-button-container {
+        text-align: center;
+    }
+}

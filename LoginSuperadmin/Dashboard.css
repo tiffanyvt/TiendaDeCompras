@@ -1,0 +1,99 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ddd;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+margin-top: 40px;
+background: #c3a9d6;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 0 10px #ccc;
+}
+
+h1 {
+color: white;
+margin-bottom: 20px;
+}
+
+table th, table td {
+    vertical-align: middle !important;
+}
+
+table th {
+    background-color: #340856 !important;
+}
+
+table td { 
+    background-color: #ddd;
+}
+
+.btn-aprobar {
+background-color: #cccccc;
+color: black;
+}
+
+.btn-rechazar {
+background-color: #cccccc;
+color: black;
+}
+
+.btn-aprobar:hover {
+background-color: #67ea83;
+}
+
+.btn-rechazar:hover {
+background-color: #c82333;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #340856 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.navbar .navbar-brand {
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #e0b3ff !important;
+}
+
+/* LOGO */
+.navbar-brand img {
+    width: 100px; /*si afecta mucho el navbar, cambiar a 60px*/
+    height: auto;
+}
+
+/* CENTRAR BUSQUEDA EN NAVBAR */
+.navbar-collapse {
+    flex-grow: 1;
+    justify-content: center;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.navbar-nav img {
+    border: 2px solid #ffffff;
+}
+
+.navbar .bi-box-arrow-right {
+   width: 50px;
+}
